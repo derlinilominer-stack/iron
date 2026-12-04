@@ -1,0 +1,6 @@
+{
+  "name": "Iron Corridor '89",
+  "description": "Cold War real-time tactical strategy across a European city and countryside theater featuring NATO and Warsaw Pact combined-arms deployment, command sectors, armor penetration, and artillery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
